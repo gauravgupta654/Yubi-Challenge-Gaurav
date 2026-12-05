@@ -1,0 +1,22 @@
+=== Overall metrics, mean +/- std over 10 seeds (n=20000) ===
+test_coverage                   0.9002 +/- 0.0089
+oos_coverage                    0.8995 +/- 0.0077
+raw_coverage_uncalibrated       0.8687 +/- 0.0049
+test_mean_width_bps            91.9131 +/- 2.9924
+test_mae_bps                   20.1313 +/- 0.4780
+baseline_mae_bps               39.4686 +/- 0.4909
+shift_coverage                  0.0768 +/- 0.0064
+shift_recal_coverage            0.8884 +/- 0.0224
+drift detected under shift in 10 of 10 seeds; false alarms: 0
+
+=== Per-rating coverage (target 0.90), mean +/- std over seeds ===
+rating              global          mondrian
+AAA          0.912 +/- 0.027     0.917 +/- 0.030
+AA           0.911 +/- 0.013     0.902 +/- 0.011
+A            0.907 +/- 0.018     0.902 +/- 0.015
+BBB          0.906 +/- 0.011     0.898 +/- 0.013
+BB           0.892 +/- 0.010     0.898 +/- 0.016
+B            0.879 +/- 0.022     0.892 +/- 0.022
+CCC          0.862 +/- 0.028     0.911 +/- 0.017
+
+worst-bucket coverage: global 0.852, mondrian 0.878
